@@ -1,0 +1,24 @@
+terminal i terminal multiplexer 
+
+terminal inspirowany foot z gpu ale rust 
+
+multiplexer inspirowany mocno tmux 
+i n-david i jego multiplexer w rust 
+ale licensja gpl3 wiec nie mozna go uzyc tylko koncepcje i konwencje 
+mocno zalezy mi na dobrych sesjach i ich zapisywaniu nawet jak wylacze PC 
+ten multiplexer bedzie praktycznie zawsze domyslnie wlaczony w terminalu XD 
+zapisywanie sesji i podzial jak w terminatorze i troche naprawde QOL technik i praktyk 
+dzieki multiplexerowi nawet jak wylacze system kazdy terminal i to co w nim bylo otwarte powinno pieknie smigac 
+i koniecznie jakis wygaszacz ekranu i qlogin w rust tez przepisac XD czy lepiej C? w C juz cos tam jest xD 
+caveutils jako czesc finedesktopu rowniez 
+
+
+
+
+
+
+
+
+
+
+
